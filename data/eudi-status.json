@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-11",
   "deadline": "2026-12-24",
   "deadlineNote": "Reg (EU) 2024/1183 obliges Member States to make at least one EUDI Wallet available within 24 months of the first implementing acts entering into force on 24 December 2024, placing the deadline at 24 December 2026.",
   "statusOrder": [
@@ -157,8 +157,18 @@
         "PID"
       ],
       "qtspPartner": null,
-      "notes": "Draft Law on the European Digital Identity Wallet published for consultation in February 2026. The Council of Ministers approved the bill on 18 November 2026 and the parliamentary Committee on Innovation and Digital Transformation passed it at first reading on 26 November; use will be voluntary and free, and the ministry aims to introduce the wallet, BG Wallet, at the beginning of 2027. Public developer repository available but no sandbox. Namirial flags Bulgaria as remaining risky for the December 2026 deadline.",
+      "notes": "Draft Law on the European Digital Identity Wallet published for consultation in February 2026. The Council of Ministers approved the bill on 18 November 2026 and the parliamentary Committee on Innovation and Digital Transformation passed it at first reading on 26 November, and the National Assembly adopted it at first reading on 1 December 2026; use will be voluntary and free, and the minister expects parliament to pass the law by the end of 2026 and the BG Wallet app to be released in the first weeks of January 2027, initially holding the identity card. Public developer repository available but no sandbox. Namirial flags Bulgaria as remaining risky for the December 2026 deadline.",
       "sources": [
+        {
+          "title": "Ministry of Innovation and Digital Transformation - Interview with Minister Vasilev for Capital",
+          "url": "https://midt.gov.bg/bg/news/1631",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Ministry of Innovation and Digital Transformation - National Assembly adopts the digital wallet bill at first reading",
+          "url": "https://midt.gov.bg/bg/news/1626",
+          "date": "2026-12-01"
+        },
         {
           "title": "BTA - Parliamentary innovation committee passes European Digital Identity Wallet bill at first reading",
           "url": "https://www.bta.bg/bg/news/economy/1254887-parlamentarnata-komisiya-po-inovatsii-prie-na-parvo-chetene-zakonoproekta-za-evr",
@@ -395,8 +405,13 @@
         "PID"
       ],
       "qtspPartner": null,
-      "notes": "Public sandbox available since April 2026. AltID has released both Age Verification and Identity Verification, though it does not yet offer full EUDI Wallet functionality.",
+      "notes": "Public sandbox available since April 2026. AltID has released both Age Verification and Identity Verification, though it does not yet offer full EUDI Wallet functionality. On 3 December 2026 the digital health insurance card became the third credential in AltID, and the agency is working to add the driving licence and other credentials.",
       "sources": [
+        {
+          "title": "Digitaliseringsstyrelsen - Få sundhedskortet i AltID",
+          "url": "https://digst.dk/nyheder/nyhedsarkiv/2026/december/faa-sundhedskortet-i-altid/",
+          "date": "2026-12-03"
+        },
         {
           "title": "European Commission - Overview of pre-notified and notified eID schemes under eIDAS (MitID notified at high)",
           "url": "https://ec.europa.eu/digital-building-blocks/sites/display/EIDCOMMUNITY/Overview+of+pre-notified+and+notified+eID+schemes+under+eIDAS",
@@ -887,8 +902,13 @@
         "EHIC"
       ],
       "qtspPartner": "Namirial, InfoCert, Aruba PEC",
-      "notes": "Italy's IT-Wallet system pairs the public IO app with accredited private wallets, with citizens activating via CIE. SPID has 41.5 million registered users, making Italy one of the most operationally advanced EUDI transition cases in Europe. An interministerial decree published in the Gazzetta Ufficiale on 23 July 2026 approved the national guidelines and experimental framework for IT-Wallet, setting out how digital credentials will be tested, governed and updated, with full alignment to eIDAS 2.0 the ultimate aim. A national test environment for private wallet providers has been open since May 2026, announced on 23 July 2026, with access on request to IPZS. On 23 November 2026 the Department for Digital Transformation began opening the public IT-Wallet in the IO app, gradually and to randomly selected users at first, with availability to everyone planned by the end of 2026. Activation requires a CIE. The wallet adds certificates of residence and school and university credentials to the driving licence, health insurance card and European Disability Card, and the digital driving licence can now be used as an identity document in Italy. The earlier Documenti su IO service remains available until July 2027. Interoperability with the wider EUDI ecosystem is planned for a later stage.",
+      "notes": "Italy's IT-Wallet system pairs the public IO app with accredited private wallets, with citizens activating via CIE. SPID has 41.5 million registered users, making Italy one of the most operationally advanced EUDI transition cases in Europe. An interministerial decree published in the Gazzetta Ufficiale on 23 July 2026 approved the national guidelines and experimental framework for IT-Wallet, setting out how digital credentials will be tested, governed and updated, with full alignment to eIDAS 2.0 the ultimate aim. A national test environment for private wallet providers has been open since May 2026, announced on 23 July 2026, with access on request to IPZS. On 23 November 2026 the Department for Digital Transformation began opening the public IT-Wallet in the IO app, gradually and to randomly selected users at first, and on 4 December 2026 it became available to all citizens and residents. Activation requires a CIE. The wallet adds certificates of residence and school and university credentials to the driving licence, health insurance card and European Disability Card, and the digital driving licence can now be used as an identity document in Italy. The earlier Documenti su IO service remains available until July 2027. Interoperability with the wider EUDI ecosystem is planned for a later stage.",
       "sources": [
+        {
+          "title": "Dipartimento per la trasformazione digitale - IT-Wallet su IO: il portafoglio pubblico digitale è disponibile per tutti",
+          "url": "https://innovazione.gov.it/notizie/articoli/it-wallet-su-io-il-portafoglio-pubblico-digitale-e-disponibile-per-tutti/",
+          "date": "2026-12-04"
+        },
         {
           "title": "Dipartimento per la trasformazione digitale - IT-Wallet: al via il portafoglio pubblico con nuovi documenti digitali",
           "url": "https://innovazione.gov.it/notizie/articoli/it-wallet-al-via-il-portafoglio-pubblico-con-nuovi-documenti-digitali-e-maggiore-sicurezza",
@@ -964,8 +984,13 @@
         "PID"
       ],
       "qtspPartner": null,
-      "notes": "Latvia developed an EUDIW prototype used in the Large Scale Pilots. Initial release with basic functionality planned for December 2026.",
+      "notes": "Latvia developed an EUDIW prototype used in the Large Scale Pilots. The State Digital Development Agency plans the initial version with basic functionality by mid-2027 at the latest, and a certified wallet at the end of 2027 or early 2028.",
       "sources": [
+        {
+          "title": "VDAA - Eiropas digitālās identitātes maks",
+          "url": "https://www.vdaa.gov.lv/lv/eiropas-digitalas-identitates-maks",
+          "date": "2026-08-31"
+        },
         {
           "title": "EU Trust List - Latvia",
           "url": "https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls/tl/LV",
@@ -1135,8 +1160,18 @@
       },
       "notableIssuers": [],
       "qtspPartner": null,
-      "notes": "Closed pilot with the EVO Wallet, run by the eGovernance Agency and developed in line with the EUDI Wallet framework. A public EVO Wallet Sandbox offers conformance tests for relying parties, checking that a verifier accepts valid credentials and rejects manipulated ones, plus credential offer and credential claims tools, without registration. Full integration still requires an agreement with the agency and a certificate from STISC through the national trust scheme, which opened to public and private organisations on 1 April 2026. In September 2026 four banks, Moldindconbank, FinComBank, EuroCreditBank and Victoriabank, began accepting EVO digital credentials for customer identification: the customer scans a QR code and chooses which of the requested data to share, removing the need to present a physical ID document. Thirty relying parties are at various stages of connection, with at least 20 expected to be operational by the end of 2026. On 26 November 2026 Parliament approved in first reading draft law no. 386 on electronic identification and trust services, which requires the government to provide at least one free, voluntary digital identity wallet modelled on the EU Digital Identity Wallet and able to create qualified electronic signatures and seals; the ministry proposes building it on the EVO app.",
+      "notes": "Closed pilot with the EVO Wallet, run by the eGovernance Agency and developed in line with the EUDI Wallet framework. A public EVO Wallet Sandbox offers conformance tests for relying parties, checking that a verifier accepts valid credentials and rejects manipulated ones, plus credential offer and credential claims tools, without registration. Full integration still requires an agreement with the agency and a certificate from STISC through the national trust scheme, which opened to public and private organisations on 1 April 2026. In September 2026 four banks, Moldindconbank, FinComBank, EuroCreditBank and Victoriabank, began accepting EVO digital credentials for customer identification: the customer scans a QR code and chooses which of the requested data to share, removing the need to present a physical ID document. Thirty relying parties are at various stages of connection, with at least 20 expected to be operational by the end of 2026. On 26 November 2026 Parliament approved in first reading draft law no. 386 on electronic identification and trust services, which requires the government to provide at least one free, voluntary digital identity wallet modelled on the EU Digital Identity Wallet and able to create qualified electronic signatures and seals; the ministry proposes building it on the EVO app. Parliament passed the law in second reading on 10 December 2026; it enters into force 12 months after publication in the Official Monitor.",
       "sources": [
+        {
+          "title": "Ziarul Național - Portofele digitale de identitate pentru cetățeni și companii: proiectul a trecut de lectura a doua",
+          "url": "https://www.ziarulnational.md/portofele-digitale-de-identitate-pentru-cetateni-si-companii-proiectul-a-trecut-de-lectura-a-doua",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Radio Chișinău - Introducerea portofelelor digitale de identitate a fost votată în lectura a doua",
+          "url": "https://radiochisinau.md/introducerea-portofelelor-digitale-de-identitate-pentru-cetateni-si-mediul-de-afaceri-a-fost-votata-in-lectura-a-doua---231965.html",
+          "date": "2026-12-10"
+        },
         {
           "title": "NordNews - Republica Moldova va introduce portofele digitale de identitate. Proiectul, votat în prima lectură",
           "url": "https://nordnews.md/stiri-nationale/republica-moldova-va-introduce-portofele-digitale-de-identitate-proiectul-votat-in-prima-lectura/",
@@ -1268,8 +1303,13 @@
         "mDL"
       ],
       "qtspPartner": null,
-      "notes": "mObywatel runs in production with nearly 10 million users on version 2.0, alongside a public commitment to fold EUDI Wallet capabilities into the app by the end of 2026. On 16 September 2026 the Ministry of Digital Affairs opened the official EUDI Wallet sandbox (Sandbox EPTC), a free testing environment that gives organisations a demonstration build of the mObywatel Europa application to integrate against and verify identity data before launch. Priority sectors named for onboarding include finance, insurance, telecommunications, transport, education, healthcare and retail. The transition to version 3.0 still carries some delivery risk. On 17 November 2026 the government adopted the draft act implementing the EUDI Wallet: the Minister of Digital Affairs will be responsible for providing it, use will be voluntary, a register of relying parties will be created and the wallet will form part of the mObywatel ecosystem. By 24 November 89 companies and institutions from 16 EU countries were testing in the Sandbox EPTC, and the wallet is ultimately to be called mObywatel Europa.",
+      "notes": "mObywatel runs in production with nearly 10 million users on version 2.0, alongside a public commitment to fold EUDI Wallet capabilities into the app by the end of 2026. On 16 September 2026 the Ministry of Digital Affairs opened the official EUDI Wallet sandbox (Sandbox EPTC), a free testing environment that gives organisations a demonstration build of the mObywatel Europa application to integrate against and verify identity data before launch. Priority sectors named for onboarding include finance, insurance, telecommunications, transport, education, healthcare and retail. The transition to version 3.0 still carries some delivery risk. On 17 November 2026 the government adopted the draft act implementing the EUDI Wallet: the Minister of Digital Affairs will be responsible for providing it, use will be voluntary, a register of relying parties will be created and the wallet will form part of the mObywatel ecosystem. By 24 November 89 companies and institutions from 16 EU countries were testing in the Sandbox EPTC, and the wallet is ultimately to be called mObywatel Europa. The bill reached the Sejm as print no. 3400 on 20 November 2026 and was referred to committee for first reading on 24 November.",
       "sources": [
+        {
+          "title": "Sejm RP - Rządowy projekt ustawy o zmianie ustawy o usługach zaufania oraz identyfikacji elektronicznej (druk nr 3400)",
+          "url": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3400",
+          "date": "2026-11-24"
+        },
         {
           "title": "Ministerstwo Cyfryzacji - Europejski Portfel Tożsamości Cyfrowej. Coraz więcej firm i instytucji przygotowuje się do zmian",
           "url": "https://www.gov.pl/web/cyfryzacja/europejski-portfel-tozsamosci-cyfrowej-coraz-wiecej-firm-i-instytucji-przygotowuje-sie-do-zmian",
@@ -1368,7 +1408,7 @@
       "group": "EU",
       "status": "Closed Pilot / LSP",
       "walletName": "RO Wallet",
-      "walletProvider": "Ministry of Internal Affairs (MAI)",
+      "walletProvider": "Ministry of Internal Affairs (DGCTI)",
       "assuranceLevel": "substantial",
       "lspParticipation": [
         "DC4EU",
@@ -1376,10 +1416,26 @@
         "WE BUILD"
       ],
       "launchOrPilotDate": null,
+      "sandbox": {
+        "name": "RO Wallet Sandbox",
+        "operator": "Ministry of Internal Affairs (DGCTI)",
+        "url": "https://sandbox.rowallet.gov.ro/",
+        "audience": "Relying parties and technical integrators (legal entities), access on request with ministry approval"
+      },
       "notableIssuers": [],
       "qtspPartner": "certSIGN, Trans Sped",
-      "notes": "Romania has formally adopted Germany's open-source EUDI Wallet solution. First phase (mobile app, PID issuance, age verification) planned for 2026. Implementation led by MEDAT, MAI, and STS. Romania's new chip-based biometric digital ID (CEI) is now available nationwide as part of the broader effort to align with eIDAS and support cross-border travel and digital public services. On 29 and 30 October 2026 the Ministry of Internal Affairs demonstrated RO Wallet at the EUDI Wallets Launchpad in Brussels, completing interoperability tests with 12 countries, and it plans the launch for citizens in January 2027. According to press reports of a status report the Government took note of in mid-November 2026, a beta for a limited group of users and the start of certification are set for 22 December 2026, the official launch for 14 January 2027 with PID, mobile driving licence, residence attestation and age verification, and further attestations and qualified electronic signatures from February 2027.",
+      "notes": "Romania has formally adopted Germany's open-source EUDI Wallet solution. First phase (mobile app, PID issuance, age verification) planned for 2026. Implementation led by MEDAT, MAI, and STS. Romania's new chip-based biometric digital ID (CEI) is now available nationwide as part of the broader effort to align with eIDAS and support cross-border travel and digital public services. On 29 and 30 October 2026 the Ministry of Internal Affairs demonstrated RO Wallet at the EUDI Wallets Launchpad in Brussels, completing interoperability tests with 12 countries, and it plans the launch for citizens in January 2027. According to press reports of a status report the Government took note of in mid-November 2026, a beta for a limited group of users and the start of certification are set for 22 December 2026, the official launch for 14 January 2027 with PID, mobile driving licence, residence attestation and age verification, and further attestations and qualified electronic signatures from February 2027. The official RO Wallet site says the launch version will come with technical security assessments rather than certification, as full EUDI Wallet certification requires features that will not be ready at launch, and that use across the EU will not yet be possible at launch. The ministry runs a public RO Wallet Sandbox: any interested legal entity, in Romania or abroad, can request access by describing its use case and naming a technical contact, and each request is reviewed by the ministry, after which documentation and test versions of the wallet are made available.",
       "sources": [
+        {
+          "title": "RO Wallet - RO Wallet: 10 mituri verificate",
+          "url": "https://rowallet.gov.ro/noutati/ro-wallet-10-mituri-verificate",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "RO Wallet Sandbox",
+          "url": "https://sandbox.rowallet.gov.ro/",
+          "date": "2026-12-11"
+        },
         {
           "title": "JURIDICE.ro - Lansarea RO Wallet este programată în 2027",
           "url": "https://www.juridice.ro/868577/lansarea-ro-wallet-este-programata-in-2027.html",
